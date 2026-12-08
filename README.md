@@ -23,7 +23,22 @@ Give Claude Desktop, Cursor, Windsurf, or Antigravity deterministic Amazon KDP p
 
 ## Quick Usage
 
-### 1. Run via MCP Config (Claude Desktop / Cursor / Windsurf)
+### 1. Zero-Config via `npx` (No npm Login / Clone Needed — Claude Desktop / Cursor / Windsurf)
+
+Because `package.json` exposes `"bin": { "kdp-preflight-mcp": "./bin/kdp-preflight-mcp.mjs" }`, AI hosts can run it straight from GitHub:
+
+```json
+{
+  "mcpServers": {
+    "kdp-preflight": {
+      "command": "npx",
+      "args": ["-y", "github:xiaomo945/kdp-preflight-mcp"]
+    }
+  }
+}
+```
+
+Or run from a local checkout:
 
 ```json
 {
@@ -39,7 +54,7 @@ Give Claude Desktop, Cursor, Windsurf, or Antigravity deterministic Amazon KDP p
 ### 2. CLI Mode (`--cli`)
 
 ```bash
-node bin/kdp-preflight-mcp.mjs --cli --trim 6x9 --pages 200 --paper cream --bleed --price 14.99
+npx -y github:xiaomo945/kdp-preflight-mcp --cli --trim 6x9 --pages 200 --paper cream --bleed --price 14.99
 ```
 
 ### 3. Run Unit & MCP Stdio Tests
