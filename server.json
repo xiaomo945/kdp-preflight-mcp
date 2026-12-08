@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.xiaomo945/kdp-preflight-mcp",
+  "description": "Amazon KDP paperback cover spine, 300-DPI wrap dimensions, PDF bleed/gutter preflight, and royalty calculator MCP server.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/xiaomo945/kdp-preflight-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "kdp-preflight-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

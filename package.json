@@ -1,0 +1,39 @@
+{
+  "name": "kdp-preflight-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT Model Context Protocol (MCP) server & CLI for Amazon KDP paperback spine width, 300-DPI cover wrap, interior PDF bleed/gutter audits, and printing cost royalty estimates.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://kdp-spine-calc.pages.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/kdp-preflight-mcp.git"
+  },
+  "bin": {
+    "kdp-preflight-mcp": "./bin/kdp-preflight-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "glama.json",
+    "server.json"
+  ],
+  "scripts": {
+    "test": "node --test tests/test_mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "amazon-kdp",
+    "self-publishing",
+    "preflight",
+    "bleed",
+    "spine-calculator",
+    "pdf"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
