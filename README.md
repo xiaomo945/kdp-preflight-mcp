@@ -7,7 +7,7 @@ Give Claude Desktop, Cursor, Windsurf, or Antigravity deterministic Amazon KDP p
 - **Interactive Web Cover & Spine Blueprint**: [kdp-spine-calc.pages.dev](https://kdp-spine-calc.pages.dev/) ([MIT Web/Python CLI repo](https://github.com/xiaomo945/kdp-spine-calculator))
 - **Automated Full-PDF Bleed & Gutter Repair GUI**: Rejected manuscript PDF? Fix `MediaBox/TrimBox/BleedBox` and odd/even alternating gutters locally in your browser via **[KDP Preflight & Bleed Auto-Fixer](https://kdp.useaitools.net/)** (free 3-page preview; Pro `$7.99/mo` or `$29` lifetime).
 - **300-DPI PNG / Etsy Margin Extension**: **[PodProfit & Resize Guard on Chrome Web Store](https://chromewebstore.google.com/detail/eenoeaknlidiefhnhkejkbecoekdgooe)**
-- **More Free Browser Tools & AI Utilities**: [UseAITools KDP Calculator](https://useaitools.me/tools/kdp-spine-bleed-calculator/) · [PromptPort Chat Exporter](https://useaitools.me/promptport/)
+- **More Free Browser Tools & AI Compliance Utilities**: [UseAITools KDP Calculator](https://useaitools.me/tools/kdp-spine-bleed-calculator/) · [EU GPSR Label Generator](https://useaitools.me/tools/eu-gpsr-label-generator/) · [EU AI Act Article 50 Provenance Inspector](https://useaiimage.com/article-50-ai-provenance/) · [PromptPort Chat Exporter](https://useaitools.me/promptport/) · [GEO & Article 50 Micro-API](https://github.com/xiaomo945/kdp-geo-micro-api) · [WordPress `/llms.txt` Plugin](https://github.com/xiaomo945/useaitools-llms-txt-geo)
 
 ---
 
