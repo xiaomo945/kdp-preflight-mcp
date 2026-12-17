@@ -6,6 +6,7 @@ Zero-dependency MIT **Model Context Protocol (MCP) Server** & CLI for AI coding 
 
 Give Claude Desktop, Cursor, Windsurf, or Antigravity deterministic Amazon KDP preflight math so AI assistants stop hallucinating spine widths, trim bleeds, and printing costs in 60 seconds:
 
+- ⚡ **3-Second Free CLI Run**: `npx -y github:xiaomo945/kdp-preflight-mcp --cli --trim 6x9 --pages 200 --paper cream --bleed --price 14.99`
 - 📐 **Free Browser Cover & Spine Blueprint**: [kdp-spine-calc.pages.dev](https://kdp-spine-calc.pages.dev/) ([Python CLI & Web Repo](https://github.com/xiaomo945/kdp-spine-calculator))
 - 🔌 **Hosted Apify Pay-Per-Event Micro-API (`$0.002/preflight`)**: [flyinghippo/kdp-geo-micro-api](https://apify.com/flyinghippo/kdp-geo-micro-api) ([Cloudflare Worker OpenAPI 3.1](https://kdp-geo-micro-api.f76560453.workers.dev/openapi.yaml))
 - 🛠️ **Fix Rejected Interior PDFs Locally (Free 3-Page Preview -> `$7.99/mo` or `$29` One-Time Pro)**: [KDP Preflight & Bleed Auto-Fixer (`kdp.useaitools.net`)](https://kdp.useaitools.net/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)
