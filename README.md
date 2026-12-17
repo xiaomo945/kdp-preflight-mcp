@@ -1,5 +1,7 @@
 # KDP Preflight MCP Server (`kdp-preflight-mcp`)
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-kdp-preflight-mcp-4b4b1e60/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-kdp-preflight-mcp-4b4b1e60)
+
 Zero-dependency MIT **Model Context Protocol (MCP) Server** & CLI for AI coding agents, publishing assistants, and authors working with Amazon KDP paperbacks (`UseAITools` Track A Publishing Utility).
 
 Give Claude Desktop, Cursor, Windsurf, or Antigravity deterministic Amazon KDP preflight math so AI assistants stop hallucinating spine widths, trim bleeds, and printing costs in 60 seconds:
