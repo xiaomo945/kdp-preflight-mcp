@@ -30,14 +30,14 @@ export const INTERIOR_BLEED_H_IN = 0.25;
 
 export function parseTrim(trimStr) {
   const key = String(trimStr || '6x9').trim().toLowerCase().replace(/"/g, '');
-  if (KDP_TRIMS_IN[key]) return KDP_TRIMS_IN[key];
+  if (Object.hasOwn(KDP_TRIMS_IN, key)) return KDP_TRIMS_IN[key];
   const m = key.match(/^(\d+(?:\.\d+)?)\s*x\s*(\d+(?:\.\d+)?)$/);
   if (!m) {
     throw new Error(`Invalid trim size "${trimStr}". Expected preset like "6x9" or custom "WxH".`);
   }
   const w = Number(m[1]);
   const h = Number(m[2]);
-  if (!(w > 0 && h > 0)) throw new Error('Trim dimensions must be positive.');
+  if (!(w > 0 && h > 0 && Number.isFinite(w * 600) && Number.isFinite(h * 600))) throw new Error('Trim dimensions must be positive.');
   return [w, h];
 }
 
@@ -56,7 +56,7 @@ export function minInsideGutterIn(pages) {
 export function computeCoverWrapSpec({ trim = '6x9', pages = 200, paper = 'white', interiorBleed = false }) {
   const [trimW, trimH] = parseTrim(trim);
   const stock = String(paper || 'white').trim().toLowerCase();
-  if (!PAPER_THICKNESS_IN[stock]) {
+  if (!Object.hasOwn(PAPER_THICKNESS_IN, stock)) {
     throw new Error(`Invalid paper stock "${paper}". Expected: ${Object.keys(PAPER_THICKNESS_IN).join(', ')}.`);
   }
   const p = Number(pages);
@@ -181,7 +181,7 @@ export function estimateUsPaperbackRoyalty({
     throw new Error(`Page count must be integer 24..828 (got ${pages}).`);
   }
   const stock = String(paper || 'white').trim().toLowerCase();
-  if (!PAPER_THICKNESS_IN[stock]) {
+  if (!Object.hasOwn(PAPER_THICKNESS_IN, stock)) {
     throw new Error(`Invalid paper "${paper}".`);
   }
   const largeTrim = tw > 6.12 || th > 9.0;

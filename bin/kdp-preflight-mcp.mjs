@@ -67,7 +67,35 @@ const TOOLS = [
   },
 ];
 
+// Validate at the protocol boundary before the CLI-friendly defaults are applied.
+function validateArguments(name, args) {
+  const tool = TOOLS.find(t => t.name === name);
+  if (!tool) throw new Error('Unknown tool: ' + name);
+  if (!args || typeof args !== 'object' || Array.isArray(args)) {
+    throw new Error('Expected an arguments object.');
+  }
+  const { properties, required } = tool.inputSchema;
+  for (const field of required) {
+    if (!Object.hasOwn(args, field)) throw new Error('Missing required field: ' + field);
+  }
+  for (const [key, rule] of Object.entries(properties)) {
+    if (!Object.hasOwn(args, key)) continue;
+    const value = args[key];
+    const valid = rule.type === 'integer' ? Number.isInteger(value)
+      : rule.type === 'number' ? Number.isFinite(value) : typeof value === rule.type;
+    if (!valid) throw new Error(key + ' must have type ' + rule.type + '.');
+    if (rule.enum && !rule.enum.includes(value)) {
+      throw new Error(key + ' must be one of: ' + rule.enum.join(', '));
+    }
+    if (value < rule.minimum || value > rule.maximum) {
+      throw new Error(key + ' must be between ' + rule.minimum + ' and ' + rule.maximum + '.');
+    }
+    if (key === 'trim' && !value.trim()) throw new Error('Enter a trim size such as 6x9.');
+  }
+}
+
 function handleToolCall(name, args = {}) {
+  validateArguments(name, args);
   switch (name) {
     case 'kdp_cover_wrap_spec':
       return computeCoverWrapSpec(args);
@@ -134,7 +162,7 @@ function handleMessage(req) {
       return sendJsonRpc({ jsonrpc: '2.0', id, result: { tools: TOOLS } });
     }
     if (method === 'tools/call') {
-      const resultObj = handleToolCall(params?.name, params?.arguments || {});
+      const resultObj = handleToolCall(params?.name, params?.arguments);
       return sendJsonRpc({
         jsonrpc: '2.0',
         id,
