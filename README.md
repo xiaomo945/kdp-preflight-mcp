@@ -48,7 +48,7 @@ The MIT-licensed MCP server and CLI have no runtime package dependencies. The ho
 
 - ⚡ **CLI example and walkthrough**: `npx -y github:xiaomo945/kdp-preflight-mcp --cli --trim 6x9 --pages 200 --paper cream --bleed --price 14.99` · [📺 30s KDP Preflight Walkthrough (`MP4`)](https://github.com/xiaomo945/kdp-preflight-mcp/releases/download/v1.0.0/B2B_Short_A01_KDP_Preflight_1080x1920_60fps.mp4)
 - 📐 **Free Browser Cover & Spine Blueprint**: [kdp-spine-calc.pages.dev](https://kdp-spine-calc.pages.dev/) ([Python CLI & Web Repo](https://github.com/xiaomo945/kdp-spine-calculator))
-- 🔌 **Hosted Apify API (check current event pricing before running)**: [flyinghippo/kdp-geo-micro-api](https://apify.com/flyinghippo/kdp-geo-micro-api) ([Cloudflare Worker OpenAPI 3.1](https://kdp-geo-micro-api.f76560453.workers.dev/openapi.yaml))
+- 🔌 **Hosted Apify API (check current event pricing before running)**: [flyinghippo/kdp-geo-micro-api](https://apify.com/flyinghippo/kdp-geo-micro-api) ([Cloudflare Worker OpenAPI 3.1](https://api.useaitools.me/openapi.yaml))
 - 🛠️ **Browser PDF tool (first 3 corrected pages free, optional paid export)**: [KDP Preflight & Bleed Auto-Fixer (`kdp.useaitools.net`)](https://kdp.useaitools.net/) · [Chrome Web Store](https://chromewebstore.google.com/detail/kdp-preflight-bleed-auto/mlffdogenooamahblpjmikmamajhdhdd)
 - 📊 **B2B Publishing Calculators & Charts (`useaitools.me`)**: [KDP Spine & Bleed Calculator](https://useaitools.me/tools/kdp-spine-bleed-calculator/) · [KDP Royalty & ACOS Calculator](https://useaitools.me/tools/kdp-royalty-ads-acos-calculator/) · [2026 Spine & Bleed Reference Chart](https://useaitools.me/guides/amazon-kdp-spine-width-bleed-reference-chart-2026/) · [`/llms.txt`](https://useaitools.me/llms.txt)
 
@@ -93,7 +93,7 @@ npm test
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT: see [LICENSE](LICENSE).
 
 ## Project listings
 
